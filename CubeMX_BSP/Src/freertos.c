@@ -51,7 +51,7 @@
 osThreadId_t testHandle;
 const osThreadAttr_t test_attributes = {
   .name = "test",
-  .stack_size = 128 * 4,
+  .stack_size = 384 * 4,
   .priority = (osPriority_t) osPriorityNormal,
 };
 

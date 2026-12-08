@@ -166,7 +166,9 @@ virtualFolder:
               folders: []
     - name: Task
       files:
-        - path: Task/src/tsk_test.cpp
+        - path: Task/src/tsk_tmf8829.c
+        - path: Task/src/tmf8829.c
+        - path: Task/src/tmf8829_image.c
       folders: []
 dependenceList: []
 outDir: build
@@ -203,6 +205,8 @@ targets:
         - GSRL/Dependence/eigen
       libList: []
     excludeList: []
+    settings:
+      debugger: cortex-debug
     toolchain: GCC
     toolchainConfigMap:
       GCC:
